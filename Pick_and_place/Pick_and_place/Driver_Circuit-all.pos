@@ -1,0 +1,44 @@
+### Footprint positions - created on 2026-03-23T18:50:02+0530 ###
+### Printed by KiCad version 9.0.2
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                   Package                                           PosX       PosY       Rot  Side
+R2        0                     R_0201_0603Metric                             116.9000   -79.5550   90.0000  bottom
+C1        4.7uF                 C_0805_2012Metric                             103.9000   -68.0500    0.0000  top
+C2        10uF                  C_0402_1005Metric_Pad0.74x0.62mm_HandSolder   133.4000   -51.0000    0.0000  top
+C3        47uF                  CAPAE1050X1050N                               125.8500   -75.1100    0.0000  top
+C4        0.1uF                 C_0402_1005Metric                             107.1000   -65.0300   90.0000  top
+C5        4.7uF                 C_0805_2012Metric                             109.4000   -65.3000   90.0000  top
+C6        0.1uF                 C_0402_1005Metric                             104.7125   -64.6300   90.0000  top
+C7        0.1uF                 C_0402_1005Metric                             103.2625   -64.5500  -90.0000  top
+C11       2200uF                CP_Radial_D10.0mm_P5.00mm                     122.4000   -59.1000    0.0000  top
+C12       0uF                   C_0402_1005Metric                             142.3500   -54.6250    0.0000  top
+C13       22uF                  C_0805_2012Metric                             137.2450   -59.9500  -90.0000  top
+C14       12pF                  C_01005_0402Metric                            103.2125   -53.1000   90.0000  top
+C15       2700pF                C_01005_0402Metric                            104.0125   -53.6000  -90.0000  top
+C16       1uF                   C_0402_1005Metric                             102.3625   -54.1500   90.0000  top
+D1        SS14                  D_SMA                                         111.3500   -79.0000  180.0000  top
+D2        D_Schottky            D_SMB                                         141.1950   -59.6500  -90.0000  top
+D3        D                     D_SMA                                         137.2000   -67.6500  180.0000  top
+J1        CONN!                 FanPinHeader_1x04_P2.54mm_Vertical            103.7500   -78.7300   90.0000  top
+J2        Conn_01x02_Pin        PinHeader_1x02_P1.00mm_Vertical               164.0000   -78.2000    0.0000  top
+J3        917-43-104-41-005000  9179310441005000                              152.8600   -61.7000    0.0000  top
+J4        917-43-104-41-005000  9179310441005000                              152.7100   -75.5900    0.0000  top
+J5        Conn_01x01_Pin        PinHeader_1x01_P1.00mm_Vertical               164.0000   -61.6500    0.0000  top
+J6        Conn_01x01_Pin        PinHeader_1x01_P1.00mm_Vertical               108.7500   -50.5000  180.0000  top
+J7        Conn_01x01_Pin        PinHeader_1x01_P1.00mm_Vertical               143.0500   -51.0000    0.0000  top
+K1        AQV252G3SX            SOP254P680X220-6N                             139.3500   -75.2600    0.0000  top
+L1        4.7uH                 744311470                                     113.9448   -73.2028    0.0000  top
+R1        0                     R_0201_0603Metric                             116.9000   -79.5400   90.0000  top
+R3        500                   R_0402_1005Metric                             134.1628   -72.5600   90.0000  top
+R4        0                     R_0201_0603Metric                             147.7000   -61.1900  -90.0000  top
+R6        1k                    R_0402_1005Metric                             110.5000   -54.0500  -90.0000  top
+R7        1k                    R_0402_1005Metric                             109.8500   -61.1100   90.0000  top
+R8        0                     R_0201_0603Metric                             139.5750   -54.2950  -90.0000  top
+R9        12k                   R_0402_1005Metric                             106.9375   -54.0000   90.0000  top
+R10       20k                   R_0402_1005Metric                             107.9375   -54.0000  -90.0000  top
+R11       10k                   R_0402_1005Metric                             105.8875   -54.0000  -90.0000  top
+R12       20k                   R_0402_1005Metric                             103.5225   -51.5500  180.0000  top
+RV1       R_Potentiometer       Potentiometer_Vishay_43_Horizontal            112.4204   -65.7860  -90.0000  top
+U1        MAX16977RAUE/V+       21-0108G_U16E-3_MXM                           105.0375   -59.0773  -90.0000  top
+## End

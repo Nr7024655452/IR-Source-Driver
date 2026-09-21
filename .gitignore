@@ -1,0 +1,6 @@
+sim/*.out
+sim/*.vcd
+*.out
+*.vcd
+*.vvp
+*.log
