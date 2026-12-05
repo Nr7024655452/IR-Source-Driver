@@ -1,6 +1,6 @@
 # Buck Converter Based IR Source Driver
 
-A compact adjustable IR source driver designed around a **MAX16977 buck converter** for driving an infrared emitter with controlled output voltage/current.
+A compact adjustable IR source driver designed around a "MAX16977 buck converter" for driving an infrared emitter with controlled output voltage/current.
 
 The project covers schematic design, component selection, PCB layout, fabrication preparation, and hardware testing using **KiCad**.
 
@@ -270,8 +270,6 @@ Electronics & Communication Engineering
 * Hardware debugging
 * Electrical testing
 * Embedded hardware development
-
----
 
 ## Disclaimer
 
