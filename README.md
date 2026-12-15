@@ -4,7 +4,6 @@ A compact adjustable IR source driver designed around a "MAX16977 buck converter
 
 The project covers schematic design, component selection, PCB layout, fabrication preparation, and hardware testing using **KiCad**.
 
----
 
 ## Project Overview
 
